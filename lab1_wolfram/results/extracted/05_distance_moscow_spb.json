@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "distance | from | Moscow, Tsentralniy\nto | Saint Petersburg, Admiralteyskiy",
+  "primary_result": "636.2 km (kilometers)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "distance | from | Moscow, Tsentralniy\nto | Saint Petersburg, Admiralteyskiy"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "636.2 km (kilometers)"
+      ]
+    },
+    {
+      "title": "Unit conversions",
+      "texts": [
+        "395.3 miles",
+        "636.2 km (kilometers)",
+        "636161 meters",
+        "6.362 × 10^7 cm (centimeters)",
+        "343.5 nmi (nautical miles)"
+      ]
+    },
+    {
+      "title": "Direct travel times",
+      "texts": [
+        "aircraft (885 km/h) | 43 minutes\nsound | 31 minutes\nlight in fiber | 3 ms (milliseconds)\nlight in vacuum | 2 ms (milliseconds)\n(assuming constant-speed great-circle path)"
+      ]
+    },
+    {
+      "title": "Map",
+      "texts": []
+    }
+  ]
+}

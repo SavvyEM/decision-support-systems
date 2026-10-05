@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "translate | hello | to Russian",
+  "primary_result": "(noun) привет | приветствие\nЗдравствуйте",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "translate | hello | to Russian"
+      ]
+    },
+    {
+      "title": "Results",
+      "texts": [
+        "(noun) привет | приветствие\nЗдравствуйте"
+      ]
+    }
+  ]
+}

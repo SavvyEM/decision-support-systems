@@ -1,0 +1,102 @@
+2026-09-19 18:17:32 | INFO     | wolfram_lab | === Обработка результатов, полученных реальными запросами к Wolfram|Alpha API ===
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 01_math_integral (Математический расчёт): результат = integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 02_population_russia (Фактологический запрос): результат = 145 million people (2023 projection) (world rank: 9th) (2024 estimate)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 03_molar_mass_h2so4 (Химический расчёт): результат = 98.07 g/mol (grams per mole)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 04_kinetic_energy (Физический расчёт): результат = kinetic energy | 250 J (joules)
+= 0.06944 W h (watt hours)
+= 1.56 × 10^12 GeV (gigaelectronvolts)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 05_distance_moscow_spb (Географический запрос): результат = 395.3 miles
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 06_usd_to_rub (Финансовый запрос): результат = 8439.38 ₽ (Russian rubles) (September 18, 2026)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 07_current_time_kazan (Временной запрос): результат = 6:14:06 pm MSK | Saturday, September 19, 2026
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 08_distance_to_mars (Астрономический запрос): результат = 1.74 au (astronomical units)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 09_bmi (Медицинский запрос): результат = body mass index | 23.15
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 10_translate_hello (Лингвистический запрос): результат = (noun) привет | приветствие
+Здравствуйте
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 11_derivative (Доп. запрос: математика (производная)): результат = d/dx(x^3 + 2 x) = 3 x^2 + 2
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 12_speed_of_light (Доп. запрос: физическая константа): результат = 2.998 × 10^8 m/s (meters per second)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 13_gdp_russia (Доп. запрос: экономика (ВВП)): результат = $2.174 trillion per year (world rank: 11th) (2024 estimate)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 14_boiling_point (Доп. запрос: физхимия (температура кипения)): результат = 120.9 °C (degrees Celsius)
+2026-09-19 18:17:32 | INFO     | wolfram_lab | Обработан запрос 15_days_until_newyear (Доп. запрос: временной интервал): результат = 104 days
+2026-09-19 18:17:32 | INFO     | wolfram_lab | === Завершено: 15/15 успешно ===
+2026-09-23 16:46:01 | INFO     | wolfram_lab | === Запуск программы: выполнение 15 запросов к Wolfram|Alpha ===
+2026-09-23 16:46:01 | INFO     | wolfram_lab | Обработка запроса 01_math_integral (Математический расчёт): 'integrate x^2 sin^3 x dx'
+2026-09-23 16:46:01 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 16:46:08 | INFO     | wolfram_lab | Запрос 'integrate x^2 sin^3 x dx' выполнен успешно
+2026-09-23 16:46:08 | INFO     | wolfram_lab | Обработка запроса 02_population_russia (Фактологический запрос): 'population of Russia 2024'
+2026-09-23 16:46:08 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'population of Russia 2024'
+2026-09-23 16:46:19 | INFO     | wolfram_lab | Запрос 'population of Russia 2024' выполнен успешно
+2026-09-23 16:46:19 | INFO     | wolfram_lab | Обработка запроса 03_molar_mass_h2so4 (Химический расчёт): 'molar mass of H2SO4'
+2026-09-23 16:46:19 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'molar mass of H2SO4'
+2026-09-23 16:46:21 | INFO     | wolfram_lab | Запрос 'molar mass of H2SO4' выполнен успешно
+2026-09-23 16:46:21 | INFO     | wolfram_lab | Обработка запроса 04_kinetic_energy (Физический расчёт): 'kinetic energy of 5kg object at 10m/s'
+2026-09-23 16:46:21 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'kinetic energy of 5kg object at 10m/s'
+2026-09-23 16:46:26 | INFO     | wolfram_lab | Запрос 'kinetic energy of 5kg object at 10m/s' выполнен успешно
+2026-09-23 16:46:26 | INFO     | wolfram_lab | Обработка запроса 05_distance_moscow_spb (Географический запрос): 'distance between Moscow and Saint Petersburg'
+2026-09-23 16:46:26 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'distance between Moscow and Saint Petersburg'
+2026-09-23 16:46:31 | INFO     | wolfram_lab | Запрос 'distance between Moscow and Saint Petersburg' выполнен успешно
+2026-09-23 16:46:31 | INFO     | wolfram_lab | Обработка запроса 06_usd_to_rub (Финансовый запрос): '100 USD to RUB'
+2026-09-23 16:46:31 | DEBUG    | wolfram_lab | Попытка 1/3: запрос '100 USD to RUB'
+2026-09-23 16:46:36 | INFO     | wolfram_lab | Запрос '100 USD to RUB' выполнен успешно
+2026-09-23 16:46:36 | INFO     | wolfram_lab | Обработка запроса 07_current_time_kazan (Временной запрос): 'current time in Kazan'
+2026-09-23 16:46:36 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'current time in Kazan'
+2026-09-23 16:46:40 | INFO     | wolfram_lab | Запрос 'current time in Kazan' выполнен успешно
+2026-09-23 16:46:40 | INFO     | wolfram_lab | Обработка запроса 08_distance_to_mars (Астрономический запрос): 'distance to Mars'
+2026-09-23 16:46:40 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'distance to Mars'
+2026-09-23 16:46:46 | INFO     | wolfram_lab | Запрос 'distance to Mars' выполнен успешно
+2026-09-23 16:46:46 | INFO     | wolfram_lab | Обработка запроса 09_bmi (Медицинский запрос): 'body mass index 180cm 75kg'
+2026-09-23 16:46:46 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'body mass index 180cm 75kg'
+2026-09-23 16:46:50 | INFO     | wolfram_lab | Запрос 'body mass index 180cm 75kg' выполнен успешно
+2026-09-23 16:46:50 | INFO     | wolfram_lab | Обработка запроса 10_translate_hello (Лингвистический запрос): 'translate hello to Russian'
+2026-09-23 16:46:50 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'translate hello to Russian'
+2026-09-23 16:46:52 | INFO     | wolfram_lab | Запрос 'translate hello to Russian' выполнен успешно
+2026-09-23 16:46:52 | INFO     | wolfram_lab | Обработка запроса 11_derivative (Доп. запрос: математика (производная)): 'derivative of x^3 + 2x'
+2026-09-23 16:46:52 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'derivative of x^3 + 2x'
+2026-09-23 16:46:54 | INFO     | wolfram_lab | Запрос 'derivative of x^3 + 2x' выполнен успешно
+2026-09-23 16:46:54 | INFO     | wolfram_lab | Обработка запроса 12_speed_of_light (Доп. запрос: физическая константа): 'speed of light'
+2026-09-23 16:46:54 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'speed of light'
+2026-09-23 16:46:56 | INFO     | wolfram_lab | Запрос 'speed of light' выполнен успешно
+2026-09-23 16:46:56 | INFO     | wolfram_lab | Обработка запроса 13_gdp_russia (Доп. запрос: экономика (ВВП)): 'GDP of Russia'
+2026-09-23 16:46:56 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'GDP of Russia'
+2026-09-23 16:47:03 | INFO     | wolfram_lab | Запрос 'GDP of Russia' выполнен успешно
+2026-09-23 16:47:03 | INFO     | wolfram_lab | Обработка запроса 14_boiling_point (Доп. запрос: физхимия (температура кипения)): 'boiling point of water at 2 atm'
+2026-09-23 16:47:03 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'boiling point of water at 2 atm'
+2026-09-23 16:47:07 | INFO     | wolfram_lab | Запрос 'boiling point of water at 2 atm' выполнен успешно
+2026-09-23 16:47:07 | INFO     | wolfram_lab | Обработка запроса 15_days_until_newyear (Доп. запрос: временной интервал): 'days until January 1 2027'
+2026-09-23 16:47:07 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'days until January 1 2027'
+2026-09-23 16:47:10 | INFO     | wolfram_lab | Запрос 'days until January 1 2027' выполнен успешно
+2026-09-23 16:47:10 | INFO     | wolfram_lab | === Завершено: 15 успешно, 0 с ошибками, время 69.4 сек ===
+2026-09-23 17:39:37 | INFO     | wolfram_lab | === Запуск программы: выполнение 15 запросов к Wolfram|Alpha ===
+2026-09-23 17:39:37 | INFO     | wolfram_lab | Обработка запроса 01_math_integral (Математический расчёт): 'integrate x^2 sin^3 x dx'
+2026-09-23 17:39:37 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 17:39:58 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'integrate x^2 sin^3 x dx' (попытка 1/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:40:00 | DEBUG    | wolfram_lab | Попытка 2/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 17:42:14 | INFO     | wolfram_lab | === Запуск программы: выполнение 15 запросов к Wolfram|Alpha ===
+2026-09-23 17:42:14 | INFO     | wolfram_lab | Обработка запроса 01_math_integral (Математический расчёт): 'integrate x^2 sin^3 x dx'
+2026-09-23 17:42:14 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 17:42:35 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'integrate x^2 sin^3 x dx' (попытка 1/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:42:37 | DEBUG    | wolfram_lab | Попытка 2/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 17:42:57 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'integrate x^2 sin^3 x dx' (попытка 2/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:43:01 | DEBUG    | wolfram_lab | Попытка 3/3: запрос 'integrate x^2 sin^3 x dx'
+2026-09-23 17:43:22 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'integrate x^2 sin^3 x dx' (попытка 3/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:43:22 | ERROR    | wolfram_lab | Не удалось выполнить запрос 'integrate x^2 sin^3 x dx' после 3 попыток
+2026-09-23 17:43:22 | ERROR    | wolfram_lab | Запрос 01_math_integral завершился ошибкой: Не удалось выполнить запрос 'integrate x^2 sin^3 x dx' после 3 попыток: HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:43:22 | INFO     | wolfram_lab | Обработка запроса 02_population_russia (Фактологический запрос): 'population of Russia 2024'
+2026-09-23 17:43:22 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'population of Russia 2024'
+2026-09-23 17:43:42 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'population of Russia 2024' (попытка 1/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:43:44 | DEBUG    | wolfram_lab | Попытка 2/3: запрос 'population of Russia 2024'
+2026-09-23 17:44:04 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'population of Russia 2024' (попытка 2/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:44:08 | DEBUG    | wolfram_lab | Попытка 3/3: запрос 'population of Russia 2024'
+2026-09-23 17:44:29 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'population of Russia 2024' (попытка 3/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:44:29 | ERROR    | wolfram_lab | Не удалось выполнить запрос 'population of Russia 2024' после 3 попыток
+2026-09-23 17:44:29 | ERROR    | wolfram_lab | Запрос 02_population_russia завершился ошибкой: Не удалось выполнить запрос 'population of Russia 2024' после 3 попыток: HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:44:29 | INFO     | wolfram_lab | Обработка запроса 03_molar_mass_h2so4 (Химический расчёт): 'molar mass of H2SO4'
+2026-09-23 17:44:29 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'molar mass of H2SO4'
+2026-09-23 17:44:49 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'molar mass of H2SO4' (попытка 1/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:44:51 | DEBUG    | wolfram_lab | Попытка 2/3: запрос 'molar mass of H2SO4'
+2026-09-23 17:45:12 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'molar mass of H2SO4' (попытка 2/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:45:16 | DEBUG    | wolfram_lab | Попытка 3/3: запрос 'molar mass of H2SO4'
+2026-09-23 17:45:36 | WARNING  | wolfram_lab | Сетевая ошибка при запросе 'molar mass of H2SO4' (попытка 3/3): HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:45:36 | ERROR    | wolfram_lab | Не удалось выполнить запрос 'molar mass of H2SO4' после 3 попыток
+2026-09-23 17:45:36 | ERROR    | wolfram_lab | Запрос 03_molar_mass_h2so4 завершился ошибкой: Не удалось выполнить запрос 'molar mass of H2SO4' после 3 попыток: HTTPSConnectionPool(host='api.wolframalpha.com', port=443): Read timed out. (read timeout=20)
+2026-09-23 17:45:36 | INFO     | wolfram_lab | Обработка запроса 04_kinetic_energy (Физический расчёт): 'kinetic energy of 5kg object at 10m/s'
+2026-09-23 17:45:36 | DEBUG    | wolfram_lab | Попытка 1/3: запрос 'kinetic energy of 5kg object at 10m/s'

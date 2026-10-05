@@ -1,0 +1,152 @@
+[
+  {
+    "id": "01_math_integral",
+    "category": "Математический расчёт",
+    "query": "integrate x^2 sin^3 x dx",
+    "status": "ok",
+    "input_interpretation": null,
+    "primary_result": "integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant",
+    "raw_file": "results/raw\\01_math_integral.json",
+    "extracted_file": "results/extracted\\01_math_integral.json"
+  },
+  {
+    "id": "02_population_russia",
+    "category": "Фактологический запрос",
+    "query": "population of Russia 2024",
+    "status": "ok",
+    "input_interpretation": "Russia | population | 2024",
+    "primary_result": "145 million people (2023 projection) (world rank: 9th) (2024 estimate)",
+    "raw_file": "results/raw\\02_population_russia.json",
+    "extracted_file": "results/extracted\\02_population_russia.json"
+  },
+  {
+    "id": "03_molar_mass_h2so4",
+    "category": "Химический расчёт",
+    "query": "molar mass of H2SO4",
+    "status": "ok",
+    "input_interpretation": "sulfuric acid | molar mass",
+    "primary_result": "98.07 g/mol (grams per mole)",
+    "raw_file": "results/raw\\03_molar_mass_h2so4.json",
+    "extracted_file": "results/extracted\\03_molar_mass_h2so4.json"
+  },
+  {
+    "id": "04_kinetic_energy",
+    "category": "Физический расчёт",
+    "query": "kinetic energy of 5kg object at 10m/s",
+    "status": "ok",
+    "input_interpretation": "kinetic energy | \nmass | 5 kg (kilograms)\nvelocity | 10 m/s (meters per second)",
+    "primary_result": "kinetic energy | 250 J (joules)\n= 0.06944 W h (watt hours)\n= 1.56 × 10^12 GeV (gigaelectronvolts)",
+    "raw_file": "results/raw\\04_kinetic_energy.json",
+    "extracted_file": "results/extracted\\04_kinetic_energy.json"
+  },
+  {
+    "id": "05_distance_moscow_spb",
+    "category": "Географический запрос",
+    "query": "distance between Moscow and Saint Petersburg",
+    "status": "ok",
+    "input_interpretation": "distance | from | Moscow, Tsentralniy\nto | Saint Petersburg, Admiralteyskiy",
+    "primary_result": "636.2 km (kilometers)",
+    "raw_file": "results/raw\\05_distance_moscow_spb.json",
+    "extracted_file": "results/extracted\\05_distance_moscow_spb.json"
+  },
+  {
+    "id": "06_usd_to_rub",
+    "category": "Финансовый запрос",
+    "query": "100 USD to RUB",
+    "status": "ok",
+    "input_interpretation": "convert $100 (US dollars) to Russian rubles",
+    "primary_result": "8424.75 ₽ (Russian rubles) (22/09/2026)",
+    "raw_file": "results/raw\\06_usd_to_rub.json",
+    "extracted_file": "results/extracted\\06_usd_to_rub.json"
+  },
+  {
+    "id": "07_current_time_kazan",
+    "category": "Временной запрос",
+    "query": "current time in Kazan",
+    "status": "ok",
+    "input_interpretation": "current time in Kazan, Kazan'",
+    "primary_result": "4:47:05 pm MSK | Wednesday, September 23, 2026",
+    "raw_file": "results/raw\\07_current_time_kazan.json",
+    "extracted_file": "results/extracted\\07_current_time_kazan.json"
+  },
+  {
+    "id": "08_distance_to_mars",
+    "category": "Астрономический запрос",
+    "query": "distance to Mars",
+    "status": "ok",
+    "input_interpretation": "Mars | distance from Earth",
+    "primary_result": "1.715 au (astronomical units)",
+    "raw_file": "results/raw\\08_distance_to_mars.json",
+    "extracted_file": "results/extracted\\08_distance_to_mars.json"
+  },
+  {
+    "id": "09_bmi",
+    "category": "Медицинский запрос",
+    "query": "body mass index 180cm 75kg",
+    "status": "ok",
+    "input_interpretation": "body mass index | \nheight | 180 cm (centimeters)\nbody weight | 75 kg (kilograms)",
+    "primary_result": "body mass index | 23.15",
+    "raw_file": "results/raw\\09_bmi.json",
+    "extracted_file": "results/extracted\\09_bmi.json"
+  },
+  {
+    "id": "10_translate_hello",
+    "category": "Лингвистический запрос",
+    "query": "translate hello to Russian",
+    "status": "ok",
+    "input_interpretation": "translate | hello | to Russian",
+    "primary_result": "(noun) привет | приветствие\nЗдравствуйте",
+    "raw_file": "results/raw\\10_translate_hello.json",
+    "extracted_file": "results/extracted\\10_translate_hello.json"
+  },
+  {
+    "id": "11_derivative",
+    "category": "Доп. запрос: математика (производная)",
+    "query": "derivative of x^3 + 2x",
+    "status": "ok",
+    "input_interpretation": "d/dx(x^3 + 2 x) = 3 x^2 + 2",
+    "primary_result": "d/dx(x^3 + 2 x) = 3 x^2 + 2",
+    "raw_file": "results/raw\\11_derivative.json",
+    "extracted_file": "results/extracted\\11_derivative.json"
+  },
+  {
+    "id": "12_speed_of_light",
+    "category": "Доп. запрос: физическая константа",
+    "query": "speed of light",
+    "status": "ok",
+    "input_interpretation": "c (speed of light)",
+    "primary_result": "2.998 × 10^8 m/s (meters per second)",
+    "raw_file": "results/raw\\12_speed_of_light.json",
+    "extracted_file": "results/extracted\\12_speed_of_light.json"
+  },
+  {
+    "id": "13_gdp_russia",
+    "category": "Доп. запрос: экономика (ВВП)",
+    "query": "GDP of Russia",
+    "status": "ok",
+    "input_interpretation": "Russia | GDP | nominal",
+    "primary_result": "$2.174 trillion per year (world rank: 11th) (2024 estimate)",
+    "raw_file": "results/raw\\13_gdp_russia.json",
+    "extracted_file": "results/extracted\\13_gdp_russia.json"
+  },
+  {
+    "id": "14_boiling_point",
+    "category": "Доп. запрос: физхимия (температура кипения)",
+    "query": "boiling point of water at 2 atm",
+    "status": "ok",
+    "input_interpretation": "water | boiling point | pressure | 2 atm (atmospheres)",
+    "primary_result": "120.9 °C (degrees Celsius)",
+    "raw_file": "results/raw\\14_boiling_point.json",
+    "extracted_file": "results/extracted\\14_boiling_point.json"
+  },
+  {
+    "id": "15_days_until_newyear",
+    "category": "Доп. запрос: временной интервал",
+    "query": "days until January 1 2027",
+    "status": "ok",
+    "input_interpretation": "days until Friday, January 1, 2027",
+    "primary_result": "100 days",
+    "raw_file": "results/raw\\15_days_until_newyear.json",
+    "extracted_file": "results/extracted\\15_days_until_newyear.json"
+  }
+]

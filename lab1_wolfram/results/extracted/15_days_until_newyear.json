@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "days until Friday, January 1, 2027",
+  "primary_result": "100 days",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "days until Friday, January 1, 2027"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "100 days"
+      ]
+    },
+    {
+      "title": "Time span",
+      "texts": [
+        "3 months 9 days",
+        "14 weeks 2 days",
+        "72 weekdays",
+        "0.27 years"
+      ]
+    }
+  ]
+}

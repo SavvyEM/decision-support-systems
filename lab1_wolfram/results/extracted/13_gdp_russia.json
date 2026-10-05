@@ -1,0 +1,60 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "Russia | GDP | nominal",
+  "primary_result": "$2.174 trillion per year (world rank: 11th) (2024 estimate)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "Russia | GDP | nominal"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "$2.174 trillion per year (world rank: 11th) (2024 estimate)"
+      ]
+    },
+    {
+      "title": "Local currency conversion",
+      "texts": [
+        "183.1 trillion ₽ per year (Russian rubles per year) (22/09/2026)"
+      ]
+    },
+    {
+      "title": "Exchange history for $2.174 trillion (US dollars)",
+      "texts": [
+        "\n1-year minimum | 154 trillion ₽ (28/05/2026 | 4 months ago)\n1-year maximum | 189.8 trillion ₽ (02/09/2026 | 21 days ago)\n1-year average | 171.1 trillion ₽ (annualized volatility: 13%)"
+      ]
+    },
+    {
+      "title": "GDP history",
+      "texts": []
+    },
+    {
+      "title": "Economic properties",
+      "texts": [
+        "GDP at exchange rate | $2.174 trillion per year (world rank: 11th)\nGDP at parity | $6.921 trillion per year (world rank: 4th)\nreal GDP | $1.612 trillion per year (price-adjusted to year-2000 US dollars) (world rank: 13th)\nGDP in local currency | 201.2 trillion ₽ per year\nGDP per capita | $14889 per year per person (world rank: 90th)\nGDP real growth | +4.344 %/yr (world rank: 62nd)\nconsumer price inflation | +8.43 %/yr (world rank: 35th)\nunemployment rate | 2.43% (world rank: 185th highest)\n(2024 estimate)"
+      ]
+    },
+    {
+      "title": "GDP components",
+      "texts": [
+        "final consumption expenditure | $1.477 trillion per year (67.92%) (world rank: 12th)\ngross capital formation | $571.7 billion per year (26.3%) (world rank: 8th)\nexternal balance on goods and services | $94.02 billion per year (4.33%) (world rank: 7th)\ntotal GDP | $2.174 trillion per year (100%) (world rank: 11th)\n(2024 estimate)"
+      ]
+    },
+    {
+      "title": "Value added by sector",
+      "texts": [
+        "agriculture | $59.64 billion per year (world rank: 10th) (2024 estimate)\nindustry | $667.8 billion per year (world rank: 6th) (2024 estimate)\nmanufacturing | $288.1 billion per year (world rank: 11th) (2024 estimate)\nservices, etc. | $726.3 billion per year (world rank: 14th) (2016 estimate)"
+      ]
+    },
+    {
+      "title": "Additional currency conversions for $2.174 trillion (US dollars)",
+      "texts": [
+        "USD | $2.174 trillion per year (US dollars per year)\nEUR | €1.878 trillion per year (euros per year)\nCNY | ￥14.61 trillion per year (Chinese yuan per year)\nJPY | ¥346.9 trillion per year (Japanese yen per year)\nGBP | £1.612 trillion per year (British pounds per year)\nCAD | C$3.027 trillion per year (Canadian dollars per year)\nMXN | $36.96 trillion per year (Mexican pesos per year)\nGTQ | Q16.59 trillion per year (Guatemala quetzales per year)\nCRC | ₡970.1 trillion per year (Costa Rican colones per year)\nHNL | L58.37 trillion per year (Honduran lempiras per year)\nJMD | J$342.9 trillion per year (Jamaican dollars per year)\nXAU | 17078.76 tn/yr (gold tons per year)\nXAG | 1.106 million tn/yr (silver tons per year)"
+      ]
+    }
+  ]
+}

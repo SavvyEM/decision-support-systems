@@ -1,0 +1,175 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 4,
+    "datatypes": "Planet",
+    "parsetiming": 0.231,
+    "parsetimedout": false,
+    "id": "IckjEnT+ay4=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIJ4ekHBOzEkuzUksSQ1ILCpOTXDOzytJzStJgAsjWC6JJYlpzCB9bEDCNa8ks6QyGMQMyEnMSy0JBpntCzQkjQFmk09mcQlEBwdIWVF+QWoRUA8fXA9cSBAo5AJUnZiXnOpWlJ/rmlhUkoFqEACO4jVP",
+    "kernelId": "393",
+    "processId": 804983,
+    "version": "2.6",
+    "inputstring": "distance to Mars",
+    "sbsallowed": false,
+    "sources": [
+      {
+        "url": "https://www6b3.wolframalpha.com/sources/PlanetDataSourceInformationNotes.html",
+        "text": "Planet data"
+      }
+    ],
+    "parentId": "f3f3113b-ac2e-4895-8b36-a25291f332e5",
+    "requestId": "f3f3113b-ac2e-4895-8b36-a25291f332e5",
+    "pods": [
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "Mars | distance from Earth"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1,
+        "expressiontypes": {
+          "name": "Grid"
+        }
+      },
+      {
+        "title": "Current result",
+        "subpods": [
+          {
+            "title": "",
+            "microsources": [
+              "PlanetData"
+            ],
+            "plaintext": "1.715 au (astronomical units)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Data",
+        "id": "Result",
+        "position": 10,
+        "primary": true,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "History",
+        "subpods": [
+          {
+            "title": "",
+            "microsources": [
+              "PlanetData"
+            ],
+            "datasources": [
+              "AllensAstrophysicalQuantities",
+              "AstronomicalAlgorithms",
+              "PlanetaryTheoriesInRectangularAndSphericalVariables",
+              "SolarSystemDynamics"
+            ],
+            "plaintext": ""
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Data",
+        "id": "DistanceHistory:PlanetData",
+        "position": 100,
+        "expressiontypes": {
+          "name": "Default"
+        },
+        "states": [
+          {
+            "count": 5,
+            "value": "±1 year",
+            "delimiters": "",
+            "states": [
+              {
+                "name": "±3 months",
+                "input": "DistanceHistory:PlanetData__±3 months"
+              },
+              {
+                "name": "±6 months",
+                "input": "DistanceHistory:PlanetData__±6 months"
+              },
+              {
+                "name": "±1 year",
+                "input": "DistanceHistory:PlanetData__±1 year"
+              },
+              {
+                "name": "±5 years",
+                "input": "DistanceHistory:PlanetData__±5 years"
+              },
+              {
+                "name": "±10 years",
+                "input": "DistanceHistory:PlanetData__±10 years"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Orbital properties",
+        "subpods": [
+          {
+            "title": "",
+            "microsources": [
+              "PlanetData"
+            ],
+            "datasources": [
+              "AllensAstrophysicalQuantities",
+              "AstronomicalAlgorithms",
+              "NationalSpaceScienceDataCenter",
+              "SolarSystemDynamics",
+              "PlanetaryTheoriesInRectangularAndSphericalVariables"
+            ],
+            "plaintext": "current distance from Earth | 1.715 au\n14.26 light minutes\naverage distance from Earth | 1.7 au\n14.1 light minutes\ncurrent distance from Sun | 1.549 au\n12.88 light minutes\napoapsis | 2.4922873 × 10^8 km\n1.66599116 au\nperiapsis | 2.06644545 × 10^8 km\n1.38133346 au\norbital period | 1.8808476 a",
+            "infos": {
+              "units": [
+                {
+                  "short": "a",
+                  "long": "Julian years"
+                },
+                {
+                  "short": "au",
+                  "long": "astronomical units"
+                },
+                {
+                  "short": "km",
+                  "long": "kilometers"
+                }
+              ]
+            }
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Data",
+        "id": "BasicPlanetOrbitalProperties:PlanetData",
+        "position": 2400,
+        "expressiontypes": {
+          "name": "Grid"
+        },
+        "states": [
+          {
+            "name": "Show non-metric",
+            "input": "BasicPlanetOrbitalProperties:PlanetData__Show non-metric"
+          },
+          {
+            "name": "More",
+            "input": "BasicPlanetOrbitalProperties:PlanetData__More"
+          }
+        ]
+      }
+    ],
+    "timing": 2.503,
+    "timedout": "",
+    "timedoutpods": ""
+  }
+}

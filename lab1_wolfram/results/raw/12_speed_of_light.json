@@ -1,0 +1,173 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 6,
+    "datatypes": "",
+    "parsetiming": 0.303,
+    "parsetimedout": false,
+    "id": "DUKtSOQ4+ME=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIJ4ekHBOzEkuzUksSQ1ILCpOTXDOzytJzStJgAsnOOYUZCQGlibmlWSWVIIN8MvPS4UYp0qMAaF5mSXFusgqwSJgcef83Nz8vODK3KT8nOKE4ILU1BT/NJ/M9IwSADPKO1M=",
+    "kernelId": "380",
+    "processId": 757924,
+    "version": "2.6",
+    "inputstring": "speed of light",
+    "sbsallowed": false,
+    "parentId": "a5c3675b-865a-4479-8bea-ce28459a8ea5",
+    "requestId": "a5c3675b-865a-4479-8bea-ce28459a8ea5",
+    "pods": [
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "c (speed of light)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Value",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "2.998 × 10^8 m/s (meters per second)"
+          },
+          {
+            "title": "",
+            "plaintext": "299792 km/s (kilometers per second)"
+          },
+          {
+            "title": "",
+            "plaintext": "186282 mi/s (miles per second)"
+          },
+          {
+            "title": "",
+            "plaintext": "6.706 × 10^8 mph (miles per hour)"
+          }
+        ],
+        "numsubpods": 4,
+        "error": false,
+        "scanner": "Unit",
+        "id": "Value",
+        "position": 2200,
+        "primary": true,
+        "expressiontypes": [
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          }
+        ],
+        "states": [
+          {
+            "name": "More digits",
+            "input": "Value__More digits"
+          },
+          {
+            "name": "Exact forms",
+            "input": "Value__Exact forms"
+          }
+        ]
+      },
+      {
+        "title": "Comparison as speed",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": " ≈ 2.4 × speed of light in diamond ( ≈ 1.24 × 10^8 m/s )"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Unit",
+        "id": "ComparisonAsSpeed",
+        "position": 2210.001,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Interpretations",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "speed"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Unit",
+        "id": "Interpretation",
+        "position": 2260,
+        "expressiontypes": {
+          "name": "Default"
+        },
+        "states": [
+          {
+            "name": "More",
+            "input": "Interpretation__More"
+          }
+        ]
+      },
+      {
+        "title": "Basic unit dimensions",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "[length] [time]^(-1)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Unit",
+        "id": "BasicUnitDimensions",
+        "position": 2270,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Corresponding quantities",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "Time to travel 1 meter from t = d/v:\n | 3.3 ns (nanoseconds)"
+          },
+          {
+            "title": "",
+            "plaintext": "Time to travel 1 kilometer from t = d/v:\n | 3.3 μs (microseconds)"
+          },
+          {
+            "title": "",
+            "plaintext": "Slowness from s = 1/v:\n | 3.3 × 10^-9 s/m (seconds per meter)"
+          }
+        ],
+        "numsubpods": 3,
+        "error": false,
+        "scanner": "Unit",
+        "id": "CorrespondingQuantity",
+        "position": 2280,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      }
+    ],
+    "timing": 1.118,
+    "timedout": "",
+    "timedoutpods": ""
+  }
+}

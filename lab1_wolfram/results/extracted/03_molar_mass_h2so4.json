@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "sulfuric acid | molar mass",
+  "primary_result": "98.07 g/mol (grams per mole)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "sulfuric acid | molar mass"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "98.07 g/mol (grams per mole)"
+      ]
+    },
+    {
+      "title": "Unit conversion",
+      "texts": [
+        "0.09807 kg/mol (kilograms per mole)"
+      ]
+    },
+    {
+      "title": "Comparisons as molar mass",
+      "texts": [
+        " ≈ ( 0.14 ≈ 1/7 ) × molar mass of fullerene ( 720.642 g/mol )",
+        " ≈ 0.51 × molar mass of caffeine ( 194.191 g/mol )",
+        " ≈ 1.7 × molar mass of sodium chloride ( 58.443 g/mol )"
+      ]
+    },
+    {
+      "title": "Corresponding quantities",
+      "texts": [
+        "Mass of a molecule m from m = M/N_A:\n | 1.6 × 10^-22 grams\n | 1.6 × 10^-25 kg (kilograms)\n | 98 u (unified atomic mass units)\n | 98 Da (daltons)",
+        "Relative molecular mass M_r from M_r = M_u/M:\n | 98"
+      ]
+    }
+  ]
+}

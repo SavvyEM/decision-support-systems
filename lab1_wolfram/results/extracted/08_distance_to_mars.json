@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "Mars | distance from Earth",
+  "primary_result": "1.715 au (astronomical units)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "Mars | distance from Earth"
+      ]
+    },
+    {
+      "title": "Current result",
+      "texts": [
+        "1.715 au (astronomical units)"
+      ]
+    },
+    {
+      "title": "History",
+      "texts": []
+    },
+    {
+      "title": "Orbital properties",
+      "texts": [
+        "current distance from Earth | 1.715 au\n14.26 light minutes\naverage distance from Earth | 1.7 au\n14.1 light minutes\ncurrent distance from Sun | 1.549 au\n12.88 light minutes\napoapsis | 2.4922873 × 10^8 km\n1.66599116 au\nperiapsis | 2.06644545 × 10^8 km\n1.38133346 au\norbital period | 1.8808476 a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "current time in Kazan, Kazan'",
+  "primary_result": "4:47:05 pm MSK | Wednesday, September 23, 2026",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "current time in Kazan, Kazan'"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "4:47:05 pm MSK | Wednesday, September 23, 2026"
+      ]
+    },
+    {
+      "title": "Clock image",
+      "texts": []
+    },
+    {
+      "title": "Current Greenwich mean time",
+      "texts": [
+        "1:47:05 pm GMT | Wednesday, September 23, 2026"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "water | boiling point | pressure | 2 atm (atmospheres)",
+  "primary_result": "120.9 °C (degrees Celsius)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "water | boiling point | pressure | 2 atm (atmospheres)"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "120.9 °C (degrees Celsius)"
+      ]
+    },
+    {
+      "title": "Unit conversions",
+      "texts": [
+        "394.1 K (kelvins)",
+        "249.6 °F (degrees Fahrenheit)",
+        "709.3 °R (degrees Rankine)",
+        "96.73 °Ré (degrees Réaumur)",
+        "70.98 °Rø (degrees Rømer)"
+      ]
+    },
+    {
+      "title": "Comparisons as temperature",
+      "texts": [
+        "6.093 °C below hottest temperature of a Concorde nose tip (127 °C)",
+        "20.92 °C above temperature at which water boils at standard pressure (99.9839 °C)",
+        "100.9 °C above conventional US room temperature (68 °F)"
+      ]
+    },
+    {
+      "title": "Corresponding quantities",
+      "texts": [
+        "Thermodynamic energy E from E = kT:\n | 34 meV (millielectronvolts)",
+        "Blackbody energy flux Φ from Φ = σT^4:\n | 1367 W/m^2 (watts per square meter)",
+        "Approximate luminous exitance from a planar blackbody radiator perpendicular to its surface:\n | 1.7 × 10^-14 lx (lux)"
+      ]
+    },
+    {
+      "title": "Nearest corresponding gas marks",
+      "texts": [
+        " | temperature | usage\ngas mark 1/2 | 120 °C | United Kingdom\nthermostat 4 | 120 °C | France\n(actual measurements may vary)"
+      ]
+    }
+  ]
+}

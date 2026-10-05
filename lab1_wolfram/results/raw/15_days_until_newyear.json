@@ -1,0 +1,103 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 3,
+    "datatypes": "DateDifference",
+    "parsetiming": 0.272,
+    "parsetimedout": false,
+    "id": "PLNGowkVGCk=6:eJyNjrsOwjAMRcNDQnwGAytiZK3KwIB4tLA3DY4ISuKqcYZ8Mz9Bk/IQWwdf2Vf2uV7UWMgRY8xNO9mhvslJnDad5FwLrznBibcOqhwtgaXqa/+6bSwlJbRgBfS89RBCpps7j9fH+gGC+uz4yV45Us8ZYyrCkrh5J5knNJyUkOPPauE1lLG5hAZ6ezU4++y5JUUhkQ5o388vhwCuVtH/ZnKSn6MxaMtgatSu2vLgXpSpcHA=",
+    "kernelId": "385",
+    "processId": 799192,
+    "version": "2.6",
+    "inputstring": "days until January 1 2027",
+    "sbsallowed": false,
+    "userinfoused": {
+      "name": "TimeZone"
+    },
+    "parentId": "71fb6099-5c58-4706-baba-45c4113cb96a",
+    "requestId": "71fb6099-5c58-4706-baba-45c4113cb96a",
+    "pods": [
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "days until Friday, January 1, 2027"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Result",
+        "subpods": [
+          {
+            "title": "",
+            "primary": true,
+            "plaintext": "100 days"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Result",
+        "position": 2,
+        "primary": true,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Time span",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "3 months 9 days"
+          },
+          {
+            "title": "",
+            "plaintext": "14 weeks 2 days"
+          },
+          {
+            "title": "",
+            "plaintext": "72 weekdays"
+          },
+          {
+            "title": "",
+            "plaintext": "0.27 years"
+          }
+        ],
+        "numsubpods": 4,
+        "error": false,
+        "scanner": "Date",
+        "id": "DifferenceConversions",
+        "position": 11,
+        "primary": true,
+        "expressiontypes": [
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          }
+        ]
+      }
+    ],
+    "timing": 1.332,
+    "timedout": "",
+    "timedoutpods": ""
+  }
+}

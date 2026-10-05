@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "convert $100 (US dollars) to Russian rubles",
+  "primary_result": "8424.75 ₽ (Russian rubles) (22/09/2026)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "convert $100 (US dollars) to Russian rubles"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "8424.75 ₽ (Russian rubles) (22/09/2026)"
+      ]
+    },
+    {
+      "title": "Exchange history for $100 (US dollars)",
+      "texts": [
+        "\n1-year minimum | 7084.76 ₽ (28/05/2026 | 4 months ago)\n1-year maximum | 8729.72 ₽ (02/09/2026 | 21 days ago)\n1-year average | 7871.53 ₽ (annualized volatility: 13%)"
+      ]
+    },
+    {
+      "title": "Additional currency conversions for $100 (US dollars)",
+      "texts": [
+        "EUR | €86.37 (euros)\nCNY | ￥672.15 (Chinese yuan)\nJPY | ¥15960 (Japanese yen)\nGBP | £74.17 (British pounds)\nCAD | C$139.25 (Canadian dollars)\nMXN | $1700.08 (Mexican pesos)\nGTQ | Q763.35 (Guatemala quetzales)\nCRC | ₡44627.70 (Costa Rican colones)\nHNL | L2685.14 (Honduran lempiras)\nJMD | J$15775.54 (Jamaican dollars)\nXAU | 0.02 oz (gold ounces)\nXAG | 1.48 oz (silver ounces)"
+      ]
+    }
+  ]
+}

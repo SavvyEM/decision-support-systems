@@ -1,0 +1,16 @@
+{
+  "wolfram_alpha": {
+    "app_id": "9VJU6ERGK8",
+    "base_url": "https://api.wolframalpha.com/v2/query",
+    "output": "json",
+    "format": "plaintext",
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "retry_backoff_seconds": 2
+  },
+  "paths": {
+    "raw_dir": "results/raw",
+    "extracted_dir": "results/extracted",
+    "log_file": "logs/run.log"
+  }
+}

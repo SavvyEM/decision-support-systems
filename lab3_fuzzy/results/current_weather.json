@@ -1,0 +1,29 @@
+{
+  "Казань": {
+    "temp": 17.75,
+    "feels_like": 17.17,
+    "humidity": 61,
+    "wind": 2.2,
+    "pressure": 1021,
+    "condition": "Clouds",
+    "condition_ru": "пасмурно"
+  },
+  "Москва": {
+    "temp": 14.25,
+    "feels_like": 13.48,
+    "humidity": 67,
+    "wind": 2.63,
+    "pressure": 1020,
+    "condition": "Clear",
+    "condition_ru": "ясно"
+  },
+  "Санкт-Петербург": {
+    "temp": 15,
+    "feels_like": 14.7,
+    "humidity": 82,
+    "wind": 5,
+    "pressure": 1007,
+    "condition": "Clouds",
+    "condition_ru": "облачно с прояснениями"
+  }
+}

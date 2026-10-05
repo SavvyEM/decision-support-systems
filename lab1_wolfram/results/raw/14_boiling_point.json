@@ -1,0 +1,194 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 6,
+    "datatypes": "Chemical,GasMark",
+    "parsetiming": 0.579,
+    "parsetimedout": false,
+    "id": "J3OaqzvkbxY=6:eJyVT7sOwjAMLE8xMrEzsCH+AQoSA0NphVgbqEsjJXGUOEP/HqcVjxGWk326O/uWN8zrQZIkfsxwRFXVw7htGFKh7kEJgkw4D2WKhsBQ+aY/016QqEfRN2U4GJLUFrMY0YCWd6GKCS9XVro6eR07SU+9KSozhxYc2+Zftje5YNK6FLUNBNUOpZLmkaE09Hm+yxu+tjwoKPpg8D44+KPXVtlGnIPoesjo66+sfjFfjCS//lZ2TMdzAY2maPUNlS+3pNHbBvjBJ+TydZA=",
+    "kernelId": "391",
+    "processId": 769425,
+    "version": "2.6",
+    "inputstring": "boiling point of water at 2 atm",
+    "sbsallowed": false,
+    "sources": [
+      {
+        "url": "https://www6b3.wolframalpha.com/sources/ChemicalDataSourceInformationNotes.html",
+        "text": "Chemical data"
+      },
+      {
+        "url": "https://www6b3.wolframalpha.com/sources/GasMarkSourceInformationNotes.html",
+        "text": "Gas mark"
+      }
+    ],
+    "parentId": "8e789b8b-ea3a-43c8-9c0a-3aea83a3433b",
+    "requestId": "8e789b8b-ea3a-43c8-9c0a-3aea83a3433b",
+    "pods": [
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "water | boiling point | pressure | 2 atm (atmospheres)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1,
+        "expressiontypes": {
+          "name": "Grid"
+        }
+      },
+      {
+        "title": "Result",
+        "subpods": [
+          {
+            "title": "",
+            "microsources": [
+              "ChemicalData"
+            ],
+            "plaintext": "120.9 °C (degrees Celsius)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Data",
+        "id": "Result",
+        "position": 10,
+        "primary": true,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Unit conversions",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "394.1 K (kelvins)"
+          },
+          {
+            "title": "",
+            "plaintext": "249.6 °F (degrees Fahrenheit)"
+          },
+          {
+            "title": "",
+            "plaintext": "709.3 °R (degrees Rankine)"
+          },
+          {
+            "title": "",
+            "plaintext": "96.73 °Ré (degrees Réaumur)"
+          },
+          {
+            "title": "",
+            "plaintext": "70.98 °Rø (degrees Rømer)"
+          }
+        ],
+        "numsubpods": 5,
+        "error": false,
+        "scanner": "Unit",
+        "id": "UnitConversion",
+        "position": 2200,
+        "expressiontypes": [
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          },
+          {
+            "name": "Default"
+          }
+        ]
+      },
+      {
+        "title": "Comparisons as temperature",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "6.093 °C below hottest temperature of a Concorde nose tip (127 °C)"
+          },
+          {
+            "title": "",
+            "plaintext": "20.92 °C above temperature at which water boils at standard pressure (99.9839 °C)"
+          },
+          {
+            "title": "",
+            "plaintext": "100.9 °C above conventional US room temperature (68 °F)"
+          }
+        ],
+        "numsubpods": 3,
+        "error": false,
+        "scanner": "Unit",
+        "id": "ComparisonAsTemperature",
+        "position": 2210.001,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Corresponding quantities",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "Thermodynamic energy E from E = kT:\n | 34 meV (millielectronvolts)"
+          },
+          {
+            "title": "",
+            "plaintext": "Blackbody energy flux Φ from Φ = σT^4:\n | 1367 W/m^2 (watts per square meter)"
+          },
+          {
+            "title": "",
+            "plaintext": "Approximate luminous exitance from a planar blackbody radiator perpendicular to its surface:\n | 1.7 × 10^-14 lx (lux)"
+          }
+        ],
+        "numsubpods": 3,
+        "error": false,
+        "scanner": "Unit",
+        "id": "CorrespondingQuantity",
+        "position": 2280,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Nearest corresponding gas marks",
+        "subpods": [
+          {
+            "title": "",
+            "microsources": [
+              "GasMark"
+            ],
+            "plaintext": " | temperature | usage\ngas mark 1/2 | 120 °C | United Kingdom\nthermostat 4 | 120 °C | France\n(actual measurements may vary)"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "UnitInformation",
+        "id": "GasMark:QuantityData",
+        "position": 3000,
+        "expressiontypes": {
+          "name": "Grid"
+        },
+        "states": [
+          {
+            "name": "Show non-metric",
+            "input": "GasMark:QuantityData__Show non-metric"
+          }
+        ]
+      }
+    ],
+    "timing": 1.692,
+    "timedout": "",
+    "timedoutpods": ""
+  }
+}

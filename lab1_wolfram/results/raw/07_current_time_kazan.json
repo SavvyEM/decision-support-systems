@@ -1,0 +1,121 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 4,
+    "datatypes": "CalendarEvent",
+    "parsetiming": 0.365,
+    "parsetimedout": false,
+    "id": "ccpW9KaNrXI=6:eJyNj8sKwjAQReMT/AyXbsRfKLUgKChNV646bROMxEQ6E0W/3hkEcdnN5c7jXGaWTSztSCmFU5Zd9J0Vg2uWHHybPJA5QY+mzmMgE6j+tcWZ0EFfPLiPC0ayRPEG5Fo7lpTNkJTM3y+wZXdsrqYlPWEoxCeuhsDVWW42veNlZQXFOUsRyNFLyys5m+9AqoND0jM2e3hD0HJzBcThxJWQZUJ0YNU/8AH9TFUa",
+    "kernelId": "380",
+    "processId": 749893,
+    "version": "2.6",
+    "inputstring": "current time in Kazan",
+    "sbsallowed": false,
+    "userinfoused": [
+      {
+        "name": "Country"
+      },
+      {
+        "name": "TimeZone"
+      }
+    ],
+    "parentId": "831ee90d-9d36-4071-86be-d5cac7a17c60",
+    "requestId": "831ee90d-9d36-4071-86be-d5cac7a17c60",
+    "pods": [
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "current time in Kazan, Kazan'"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Result",
+        "subpods": [
+          {
+            "title": "",
+            "primary": true,
+            "plaintext": "4:47:05 pm MSK | Wednesday, September 23, 2026"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Result",
+        "position": 2,
+        "primary": true,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Clock image",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": ""
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Date",
+        "id": "ClockImage",
+        "position": 2200,
+        "expressiontypes": {
+          "name": "Default"
+        }
+      },
+      {
+        "title": "Current Greenwich mean time",
+        "subpods": [
+          {
+            "title": "",
+            "plaintext": "1:47:05 pm GMT | Wednesday, September 23, 2026"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Date",
+        "id": "CurrentGMTTime",
+        "position": 3000,
+        "expressiontypes": {
+          "name": "Grid"
+        }
+      }
+    ],
+    "assumptions": [
+      {
+        "type": "SubCategory",
+        "word": "Kazan",
+        "template": "Assuming ${desc1}. Use ${desc2} instead",
+        "count": 2,
+        "values": [
+          {
+            "name": "{Kazan, Tatarstan, Russia}",
+            "desc": "Kazan (Russia)",
+            "input": "%2ADPClash.CityE.Kazan-_%2A%2AKazan.Tatarstan.Russia--"
+          },
+          {
+            "name": "{Kazan, Ankara, Turkey}",
+            "desc": "Kazan (Turkey)",
+            "input": "%2ADPClash.CityE.Kazan-_%2A%2AKazan.Ankara.Turkey--"
+          }
+        ]
+      }
+    ],
+    "timing": 0.771,
+    "timedout": "",
+    "timedoutpods": ""
+  }
+}

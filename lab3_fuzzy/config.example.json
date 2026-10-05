@@ -1,0 +1,9 @@
+{
+  "openweathermap": {
+    "api_key": "YOUR-OPENWEATHERMAP-API-KEY"
+  },
+  "data": {
+    "archive_file": "data/wr316844.txt",
+    "climate_norm_years": 30
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {"id": "01_math_integral",       "category": "Математический расчёт", "query": "integrate x^2 sin^3 x dx"},
+  {"id": "02_population_russia",   "category": "Фактологический запрос", "query": "population of Russia 2024"},
+  {"id": "03_molar_mass_h2so4",    "category": "Химический расчёт", "query": "molar mass of H2SO4"},
+  {"id": "04_kinetic_energy",      "category": "Физический расчёт", "query": "kinetic energy of 5kg object at 10m/s"},
+  {"id": "05_distance_moscow_spb", "category": "Географический запрос", "query": "distance between Moscow and Saint Petersburg"},
+  {"id": "06_usd_to_rub",          "category": "Финансовый запрос", "query": "100 USD to RUB"},
+  {"id": "07_current_time_kazan",  "category": "Временной запрос", "query": "current time in Kazan"},
+  {"id": "08_distance_to_mars",    "category": "Астрономический запрос", "query": "distance to Mars"},
+  {"id": "09_bmi",                 "category": "Медицинский запрос", "query": "body mass index 180cm 75kg"},
+  {"id": "10_translate_hello",     "category": "Лингвистический запрос", "query": "translate hello to Russian"},
+  {"id": "11_derivative",          "category": "Доп. запрос: математика (производная)", "query": "derivative of x^3 + 2x"},
+  {"id": "12_speed_of_light",      "category": "Доп. запрос: физическая константа", "query": "speed of light"},
+  {"id": "13_gdp_russia",          "category": "Доп. запрос: экономика (ВВП)", "query": "GDP of Russia"},
+  {"id": "14_boiling_point",       "category": "Доп. запрос: физхимия (температура кипения)", "query": "boiling point of water at 2 atm"},
+  {"id": "15_days_until_newyear",  "category": "Доп. запрос: временной интервал", "query": "days until January 1 2027"}
+]

@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "error": false,
+  "input_interpretation": "Russia | population | 2024",
+  "primary_result": "145 million people (2023 projection) (world rank: 9th) (2024 estimate)",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "texts": [
+        "Russia | population | 2024"
+      ]
+    },
+    {
+      "title": "Result",
+      "texts": [
+        "145 million people (2023 projection) (world rank: 9th) (2024 estimate)"
+      ]
+    },
+    {
+      "title": "Recent population history",
+      "texts": []
+    },
+    {
+      "title": "Long-term population history",
+      "texts": []
+    },
+    {
+      "title": "Demographics",
+      "texts": [
+        "population | 145 million people (2023 projection) (world rank: 9th) (2024 estimate)\npopulation density | 8.84 people/km^2 (people per square kilometer) (world rank: 222nd) (2024 estimate)"
+      ]
+    },
+    {
+      "title": "Age distribution",
+      "texts": []
+    },
+    {
+      "title": "Largest cities",
+      "texts": [
+        "city | population\nMoscow, Central | 13.01 million people\nSaint Petersburg, Admiralteysky | 5.602 million people\nNovosibirsk | 1.634 million people\nYekaterinburg | 1.344 million people\nNizhny Novgorod | 1.213 million people\n(2006, 2010, 2015, 2016, 2017, 2018, 2021, 2023, and 2024 estimates)"
+      ]
+    },
+    {
+      "title": "Comparisons",
+      "texts": [
+        " ≈ ( 0.019 ≈ 1/54 ) × world population ( 7.795 billion people )",
+        " ≈ 0.69 × current population of Brazil ( 209.3 million people )",
+        " ≈ 1.4 × current population of Philippines ( 104.9 million people )"
+      ]
+    }
+  ]
+}
