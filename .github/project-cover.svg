@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Decision Support — Python · Prolog · Wolfram</title>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101827"/><stop offset="1" stop-color="#152c3f"/></linearGradient><linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="294" y2="221"><stop stop-color="#69e2d8"/><stop offset="1" stop-color="#849dff"/></linearGradient></defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="59" y="77" font-size="24" letter-spacing="5" fill="#69e2d8">SAVVYEM</text><text x="55" y="157" font-size="62" font-weight="700" letter-spacing="-2" fill="#f4f7ff">Decision Support</text><text x="59" y="218" font-size="26" fill="#c1d1e7">Python · Prolog · Wolfram</text></g>
+<g transform="translate(808 23)" color="#69e2d8" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 201 Q65 -141 141 201"/><path d="M15 201 Q157 -127 228 201"/><path d="M15 201 Q249 -113 315 201"/><path d="M15 22V201H318 M15 129H300"/><circle cx="165" cy="129" r="7" fill="currentColor" stroke="none"/></g></svg>
